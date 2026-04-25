@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/style.css">
     <title>Интересный Старый Оскол</title>
+    <link rel="stylesheet"  href="slick/slick.css">
+    <link rel="stylesheet"  href="slick/slick-theme.css">
 </head>
 
 <body>
@@ -15,20 +17,24 @@
             <nav class="nav">
                 <ul class="nav_list">
                     <li class="nav_item"><a class="nav_link" href="index.html">Главная</a></li>
-                    <li class="nav_item nav_item--dropdown"><a class="nav_link nav_link--dropdown" href="#menu"> Меню</a>
-                    <ul class="nav_submenu">
-                        <li class="nav_subitem">
-                            <a class="nav_sublink" href="places.html">Места</a>
-                        </li>
-                        <li class="nav_subitem">
-                            <a class="nav_sublink" href="photo.html">Фото</a>
-                        </li>
-                        <li class="nav_subitem">
-                            <a class="nav_sublink" href="map.html">Карта</a>
-                        </li>
-                    </ul>
+                    <li class="nav_item nav_item--dropdown"><a class="nav_link nav_link--dropdown" href="#menu">
+                            Меню</a>
+                        <ul class="nav_submenu">
+                            <li class="nav_subitem">
+                                <a class="nav_sublink" href="places.html">Места</a>
+                            </li>
+                            <li class="nav_subitem">
+                                <a class="nav_sublink" href="photo.html">Фото</a>
+                            </li>
+                            <li class="nav_weather">
+                                <a class="nav_sublink" href="weather.html" >Погода</a>
+                            </li>
+                            <li class="nav_subitem">
+                                <a class="nav_sublink" href="map.html">Карта</a>
+                            </li>
+                        </ul>
                     </li>
-                    <li class="nav_item"><a class="nav_link" href="#content">Контакты</a></li>
+                    <li class="nav_item"><a class="nav_link" href="#contact">Контакты</a></li>
                 </ul>
             </nav>
         </div>
@@ -56,6 +62,15 @@
                 </div>
             </div>
         </section>
+            <section class="slider-section">
+<div class="slider">
+  <div><img src="img/home.png"></div>
+  <div><img src="img/home5.png"></div>
+  <div><img src="img/home6.png"></div>
+</div>
+</section>
+
+
         <section class="features" id="about">
             <div class="conteiner">
                 <h2 class="section-title">
@@ -95,126 +110,80 @@
             </div>
         </section>
 
-        <section class="testimonials" id="reviews">
+        <section class="catalog" id="menu">
             <div class="conteiner">
-                <h2 class="section-title">Отзывы о Старом Осколе</h2>
-                <div class="testimonials_grid">
-                    <article class="review">
-                        <div class="review_head">
-                            <div class="review_avatar" aria-hidden="true">A</div>
-                            <div class="review_meta">
-                                <p class="reviews_name">Арсений</p>
-                                <p class="review_role">Уборщик</p>
-                            </div>
-                            </div>
-                            <div class="review_rating" aria-label="Рейтинг: 5 из 5">☆☆☆☆☆</div>
-                            <div class="review_text">
-                                <p>Отличный город! Очень довольны пребыванием здесь.</p>
-                            </div>
-                    </article>
-                    <article class="review">
-                        <div class="review_head">
-                            <div class="review_avatar" aria-hidden="true">K</div>
-                            <div class="review_meta">
-                                <p class="reviews_name">Кирилл</p>
-                                <p class="review_role">Безработный</p>
-                            </div>
-                            </div>
-                            <div class="review_rating" aria-label="Рейтинг: 5 из 5">☆☆☆☆☆</div>
-                            <div class="review_text">
-                                <p>Отличный город! Очень довольны пребыванием здесь.</p>
-                            </div>
-                    </article>
-                    <article class="review">
-                        <div class="review_head">
-                            <div class="review_avatar" aria-hidden="true">S</div>
-                            <div class="review_meta">
-                                <p class="reviews_name">Славик</p>
-                                <p class="review_role">Роблоксер</p>
-                            </div>
-                            </div>
-                            <div class="review_rating" aria-label="Рейтинг: 5 из 5">☆☆☆☆☆</div>
-                            <div class="review_text">
-                                <p>Отличный город! Очень довольны пребыванием здесь.</p>
-                            </div>
-                    </article>
-                </div>
+                <h2 class="section-title">Виды экскурсий</h2>
+
+                <div class="catalog_grid"></div>
+                <article class="product_card">
+                    <div class="product_card_media">
+                        <span class="product_card_badge">Новинка</span>
+                    </div>
+                    <div class="product_card_body">
+                        <h3 class="product_card_title">Экскурсия по историческим местам</h3>
+                        <p class="product_card_desc">Пешеходный маршрут по старинным музеям, памятникам и культурным
+                            объектам Старого Оскола.</p>
+                    </div>
+                    <div class="product_card_bottom">
+                        <span class="product_card_price">500р</span>
+                        <a class="product_card_btn" href="a">Заказать</a>
+                    </div>
+                </article>
+                <article class="product_card">
+                    <div class="product_card_media">
+                        <span class="product_card_badge">Новинка</span>
+                    </div>
+                    <div class="product_card_body">
+                        <h3 class="product_card_title">Частный тур по промышленным объектам</h3>
+                        <p class="product_card_desc">Познакомьтесь с легендарными ГОКами: Стойленским и Лебединским, их
+                            историей и технологией.</p>
+                    </div>
+                    <div class="product_card_bottom">
+                        <span class="product_card_price">250р</span>
+                        <a class="product_card_btn" href="a">Заказать</a>
+                    </div>
+                </article>
+                <article class="product_card">
+                    <div class="product_card_media">
+                        <span class="product_card_badge">Новинка</span>
+                    </div>
+                    <div class="product_card_body">
+                        <h3 class="product_card_title">Эко-прогулка по набережной</h3>
+                        <p class="product_card_desc">Маршрут через зелёные зоны и набережную реки с остановками у лучших
+                            фотозон.</p>
+                    </div>
+                    <div class="product_card_bottom">
+                        <span class="product_card_price">250р</span>
+                        <a class="product_card_btn" href="a">Заказать</a>
+                    </div>
+                </article>
             </div>
         </section>
-    
-    <section class="catalog" id="menu">
-        <div class="conteiner">
-            <h2 class="section-title">Меню</h2>
-
-            <div class="catalog_grid"></div>
-            <article class="product_card">
-                <div class="product_card_media">
-                    <span class="product_card_badge">Новинка</span>
-                    <img src="#" alt="">
-                </div>
-                <div class="product_card_body">
-                    <h3 class="product_card_title">Гит по интересным местам</h3>
-                    <p class="product_card_desc">Гит по самым интересным местам города: Музеи, парки, памятники и многое другое.</p>
-                    
-                </div>
-                <div class="product_card_bottom">
-                <span class="product_card_price">500р</span>
-                <a class="product_card_btn" href="a">Заказать</a>
-                </div>
-            </article>
-                        <article class="product_card">
-                <div class="product_card_media">
-                    <span class="product_card_badge">Новинка</span>
-                    <img src="#" alt="">
-                </div>
-                <div class="product_card_body">
-                    <h3 class="product_card_title">Гит по интересным местам</h3>
-                    <p class="product_card_desc">Гит по самым интересным местам города: Музеи, парки, памятники и многое другое.</p>
-                    
-                </div>
-                <div class="product_card_bottom">
-                <span class="product_card_price">250р</span>
-                <a class="product_card_btn" href="a">Заказать</a>
-                </div>
-            </article>
-                        <article class="product_card">
-                <div class="product_card_media">
-                    <span class="product_card_badge">Новинка</span>
-                    <img src="#" alt="">
-                </div>
-                <div class="product_card_body">
-                    <h3 class="product_card_title">Гит по интересным местам</h3>
-                    <p class="product_card_desc">Гит по самым интересным местам города: Музеи, парки, памятники и многое другое.</p>
-                    
-                </div>
-                <div class="product_card_bottom">
-                <span class="product_card_price">250р</span>
-                <a class="product_card_btn" href="a">Заказать</a>
-                </div>
-            </article>
-        </div>
-    </section>
-</main>
- <footer class="footer" id="contact">
+    </main>
+    <footer class="footer" id="contact">
         <div class="conteiner footer_inner">
-            <div class="footer_brand"> 
-            <p class="footer_logo">Oskol</p>
-            <p class="footer_text">® 2026 Интересный Старый Оскол</p>
-            <p class="footer_text" id="footer_text"> Контакты: info@interesting-old-oscold.ru</p>
+            <div class="footer_brand">
+                <p class="footer_logo">Oskol</p>
+                <p class="footer_text">® 2026 Интересный Старый Оскол</p>
+                <p class="footer_text" id="footer_text"> Контакты: info@interesting-old-oscold.ru</p>
             </div>
             <div class="footer_links">
-            <a class="footer_link" href="about.html" >FAQ</a>
-            <a class="footer_link" href="index.html">Главная</a>
-            <a class="footer_link" href="places.html">Места</a>
-            <a class="footer_link" href="photo.html">Фото</a>
-            <a class="footer_link" href="map.html">Карта</a>
-        </div>
-        <div class="footer_right">
-            <a class="footer_link" href="#">Политика конфиденциальности</a>
-            <a class="footer_top" href="#">Наверх</a>
-        </div>
+                <a class="footer_link" href="about.html">FAQ</a>
+                <a class="footer_link" href="index.html">Главная</a>
+                <a class="footer_link" href="places.html">Места</a>
+                <a class="footer_link" href="photo.html">Фото</a>
+                <a class="footer_link" href="map.html">Карта</a>
+            </div>
+            <div class="footer_right">
+                <a class="footer_link" href="#">Политика конфиденциальности</a>
+                <a class="footer_top" href="#">Наверх</a>
+            </div>
         </div>
     </footer>
+<script src="https://code.jquery.com/jquery-1.11.0.min.js"></script>
+<script src="https://code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+<script src="slick/slick.min.js"></script>
+<script src="js.js"></script>
 </body>
 
 </html>

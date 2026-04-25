@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода в Старом Осколе</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="conteiner header_inner">
+            <a class="logo" href="index.html">Oskol</a>
+            <nav class="nav">
+                <ul class="nav_list">
+                    <li class="nav_item"><a class="nav_link" href="index.html">Главная</a></li>
+                    <li class="nav_item nav_item--dropdown"><a class="nav_link nav_link--dropdown" href="#menu"> Меню</a>
+                    <ul class="nav_submenu">
+                        <li class="nav_subitem">
+                            <a class="nav_sublink" href="places.html">Места</a>
+                        </li>
+                        <li class="nav_subitem">
+                            <a class="nav_sublink" href="photo.html">Фото</a>
+                        </li>
+                        <li class="nav_weather">
+                                <a class="nav_sublink" href="weather.html" >Погода</a>
+                        </li>
+                        <li class="nav_subitem">
+                            <a class="nav_sublink" href="map.html">Карта</a>
+                        </li>
+                    </ul>
+                    </li>
+                    <li class="nav_item"><a class="nav_link" href="#footer_text">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+<main>
+
+<section class="weather" id="weather">
+  <div class="conteiner weather_inner">
+
+    <h2 class="section-title">Погода</h2>
+    <div class="weather_card">
+      <p class="weather_city" id="cityName">Старый Оскол</p>
+      <p class="weather_hint">Реальные данные с сервера</p>
+    </div>
+
+    <canvas id="tempChart"></canvas>
+    <div class="forecast" id="forecast"></div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="conteiner footer_inner">
+    <p class="footer_text">© 2026 Интересный Старый Оскол</p>
+  </div>
+</footer>
+
+<script src="weather.js"></script>
+<footer class="footer" id="contact">
+        <div class="conteiner footer_inner">
+            <div class="footer_brand">
+                <p class="footer_logo">Oskol</p>
+                <p class="footer_text">® 2026 Интересный Старый Оскол</p>
+                <p class="footer_text" id="footer_text"> Контакты: info@interesting-old-oscold.ru</p>
+            </div>
+            <div class="footer_links">
+                <a class="footer_link" href="about.html">FAQ</a>
+                <a class="footer_link" href="index.html">Главная</a>
+                <a class="footer_link" href="places.html">Места</a>
+                <a class="footer_link" href="photo.html">Фото</a>
+                <a class="footer_link" href="map.html">Карта</a>
+            </div>
+            <div class="footer_right">
+                <a class="footer_link" href="#">Политика конфиденциальности</a>
+                <a class="footer_top" href="#">Наверх</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
